@@ -1,19 +1,19 @@
+
 apiVersion: v1
 kind: Pod
 metadata:
   name: resources-demo
 spec:
   containers:
-  - name: nginx
-    image: nginx
-    resources:
-      # softlinks
-    requests:
-      memory: "64Mi" # RAM
-      cpu: "250m" # CPU
+    - name: nginx
+      image: nginx
+      resources:
+        # Minimum resources (requests)
+        requests:
+          memory: "64Mi"
+          cpu: "250m"
 
-       # hard limit
-      limits:
-       memory: "120Mi" # RAM
-       cpu: "150m" # CPU
-    
+        # Maximum resources (limits)
+        limits:
+          memory: "120Mi"
+          cpu: "500m"
