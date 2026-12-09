@@ -5,12 +5,12 @@ metadata:
 spec:
   type: NodePort
   selector:
-    # Labels are used as selectors
+    # labels are used as selectors
     project: roboshop
     component: frontend
-    env: dev
+    environment: dev
   ports:
-    - protocol: TCP
-      port: 80
-      targetPort: 80
-  type: ClusterIP
+  - protocol: TCP
+    port: 80 # servie port
+    targetPort: 80 # container port
+    nodePort: 32141
