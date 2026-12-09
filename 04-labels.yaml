@@ -1,0 +1,13 @@
+apiversion: v1
+kind: pod
+metadata:
+  name: labels
+  namespace: roboshop
+  lables:
+    project: roboshop
+    component: frontend
+    env: dev
+spec:
+  containers:
+  - name: nginx
+    image: nginx    
