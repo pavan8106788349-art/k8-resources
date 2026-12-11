@@ -37,8 +37,9 @@ spec:
     volumeMounts:
     - name: html-data
       mountPath: /usr/share/nginx/html
-    volumes:
+
+  volumes:
   - name: html-data
     persistentVolumeClaim:
       claimName: ebs
-      
+
