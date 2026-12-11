@@ -4,7 +4,7 @@ metadata:
   name: roboshop-efs
 provisioner: efs.csi.aws.com
 parameters:
-  provisioningMode: efs-ap
-  fileSystemId: fs-0ef26001d0791e0ac
+  provisioningMod: s3files-ap
+  fileSystemId: fs-030857504a074e383
   directoryPerms: "700"
-  basePath: "/roboshop"
+  basepath: "/roboshop"
