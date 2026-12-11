@@ -1,3 +1,4 @@
+
 apiVersion: v1
 kind: Pod
 metadata:
@@ -8,12 +9,16 @@ spec:
     name: nginx
     volumeMounts:
     - mountPath: /var/log/nginx
-    - image: almalinux:9
-      name: almalinux
+      name: nginx-logs
+
+  - image: almalinux:9
+    name: almalinux
+    command: ["sleep", "3600"]
     volumeMounts:
     - mountPath: /mnt/nginx-logs
-      name: nginx-logs  
-      readonly: true
+      name: nginx-logs
+      readOnly: true
+
   volumes:
   - name: nginx-logs
     emptyDir:
